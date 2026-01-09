@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="Meter">
+        <p>
+            <label>Meter to Inches</label>
+            <input id="inputMeter" type="number" placeholder="M"
+            oninput="lengthConverter(this.value)" onchange="lengthConverter(this.value)">
+        </p>
+        <p>Inches: <span id="outputInches"></span></p>
+    </div>
+
+    <div class="Kilograms">
+        <p>
+            <label>Kilograms to Pounds</label>
+            <input id="inputKilogram" type="number" placeholder="KG"
+            oninput="WeightConverter(this.value)" onchange="WeightConverter(this.value)">
+        </p>
+        <p>Pounds: <span id="outputPounds"></span></p>
+    </div>
+
+    <div class="Kilometers">
+        <p>
+            <label>Kilometers to Miles</label>
+            <input id="inputKilometer" type="number" placeholder="KM"
+            oninput="lengthConverterKM(this.value)" onchange="lengthConverterKM(this.value)">
+        </p>
+        <p>Miles: <span id="outputMiles"></span></p>
+    </div>
+
+    <div class="Liter">
+        <p>
+            <label>Liter to Gallon</label>
+            <input id="inputKilometer" type="number" placeholder="KM"
+            oninput="liquidConverter(this.value)" onchange="liquidConverter(this.value)">
+        </p>
+        <p>Gallons: <span id="outputGallon"></span></p>
+    </div>
+
+    <div class="Celsius">
+        <p>
+            <label>Celsius to Fahrenheit</label>
+            <input id="inputCelsius" type="number" placeholder="C*"
+            oninput="tempConverter(this.value)" onchange="tempConverter(this.value)">
+        </p>
+        <p>Fahrenheit: <span id="outputFahrenheit"></span></p>
+    </div>
+    <script src="scripts.js"></script>
+</body>
+</html>
